@@ -1,7 +1,7 @@
-name: KibanHologramAddon
+name: KibanNPCAddon
 description: $description
 version: '${version}'
-main: gg.saki.kibanHologramAddon.KibanHologramAddon
+main: gg.saki.kibanNPCAddon.KibanNPCAddon
 api-version: '1.21.11'
 load: POSTWORLD
 authors: [ ROH0N ]

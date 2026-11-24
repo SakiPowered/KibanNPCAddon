@@ -2,6 +2,7 @@ plugins {
     id("java-library")
     alias(libs.plugins.shadow)
     alias(libs.plugins.paperweight.userdev)
+    alias(libs.plugins.lombok)
 }
 
 repositories {
@@ -24,6 +25,10 @@ dependencies {
 }
 
 paperweight.reobfArtifactConfiguration = io.papermc.paperweight.userdev.ReobfArtifactConfiguration.MOJANG_PRODUCTION
+
+lombok {
+    version = libs.versions.lombokVersion
+}
 
 java {
     toolchain.languageVersion = JavaLanguageVersion.of(21)

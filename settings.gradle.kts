@@ -1,1 +1,1 @@
-rootProject.name = "KibanHologramAddon"
+rootProject.name = "KibanNPCAddon"
